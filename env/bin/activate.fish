@@ -29,7 +29,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV "/Users/joffredvargas/Desktop/portafolio/env"
+set -gx VIRTUAL_ENV "/Users/joffredvargas/Documents/Bootcamp/Bootcamp_2025/Bootcamp_python/Practicas_bootcamp/M8/portafolio/env"
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/bin" $PATH

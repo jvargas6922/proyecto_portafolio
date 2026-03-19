@@ -1,25 +1,26 @@
 <header class="header" id="navbar-collapse-toggle">
+    {% with current_url_name=request.resolver_match.url_name %}
     <!-- Fixed Navigation Starts -->
     <ul class="icon-menu d-none d-lg-block revealator-slideup revealator-once revealator-delay1">
-        <li class="icon-box active">
+        <li class="icon-box {% if current_url_name == 'index' %}active{% endif %}">
             <i class="fa fa-home"></i>
-            <a href="index.html">
+            <a href="{% url 'index' %}">
                 <h2>Home</h2>
             </a>
         </li>
-        <li class="icon-box">
+        <li class="icon-box {% if current_url_name == 'nosotros' %}active{% endif %}">
             <i class="fa fa-user"></i>
             <a href="{% url 'nosotros' %}">
                 <h2>About</h2>
             </a>
         </li>
-        <li class="icon-box">
+        <li class="icon-box {% if current_url_name == 'portafolio' %}active{% endif %}">
             <i class="fa fa-briefcase"></i>
             <a href="{% url 'portafolio' %}">
                 <h2>Portfolio</h2>
             </a>
         </li>
-        <li class="icon-box">
+        <li class="icon-box {% if current_url_name == 'contacto' %}active{% endif %}">
             <i class="fa fa-envelope-open"></i>
             <a href="{% url 'contacto' %}">
                 <h2>Contact</h2>
@@ -41,25 +42,25 @@
             <span></span>
             <span></span>
             <ul class="list-unstyled" id="menu">
-                <li class="{% if body_class == 'home' %}active{% endif %}">
-                    <a href="index.html">
+                <li class="{% if current_url_name == 'index' %}active{% endif %}">
+                    <a href="{% url 'index' %}">
                         <i class="fa fa-home"></i>
                         <span>Home</span>
                     </a>
                 </li>
-                <li class="{% if body_class == 'nosotros' %}active{% endif %}">
+                <li class="{% if current_url_name == 'nosotros' %}active{% endif %}">
                     <a href="{% url 'nosotros' %}">
                         <i class="fa fa-user"></i>
                         <span>About</span>
                     </a>
                 </li>
-                <li class="{% if body_class == 'portafolio' %}active{% endif %}">
+                <li class="{% if current_url_name == 'portafolio' %}active{% endif %}">
                     <a href="{% url 'portafolio' %}">
                         <i class="fa fa-folder-open"></i>
                         <span>Portfolio</span>
                     </a>
                 </li>
-                <li class="{% if body_class == 'contacto' %}active{% endif %}">
+                <li class="{% if current_url_name == 'contacto' %}active{% endif %}">
                     <a href="{% url 'contacto' %}">
                         <i class="fa fa-envelope-open"></i>
                         <span>Contact</span>
@@ -75,4 +76,5 @@
         </div>
     </nav>
     <!-- Mobile Menu Ends -->
+    {% endwith %}
 </header>
