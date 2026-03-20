@@ -12,54 +12,54 @@
         <div class="col-6">
             <ul class="about-list list-unstyled open-sans-font">
                 <li> 
-                    <span class="title">first name :</span> 
-                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Lucy</span> 
+                    <span class="title">Nombre :</span> 
+                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ professional.name }}</span> 
                 </li>
                 <li> 
-                    <span class="title">last name :</span> 
-                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Milner</span> 
+                    <span class="title">Apellido :</span> 
+                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ professional.last_name }}</span> 
                 </li>
                 <li> 
-                    <span class="title">Age :</span> 
-                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">27 Years</span> 
+                    <span class="title">Edad :</span> 
+                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ professional.age }} años</span> 
                 </li>
                 <li> 
-                    <span class="title">Nationality :</span> 
-                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Tunisian</span> 
+                    <span class="title">Nacionalidad :</span> 
+                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ professional.nacionality }}</span> 
                 </li>
                 <li> 
                     <span class="title">Freelance :</span> 
-                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Available</span> 
+                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{% if professional.frelance %}Disponible{% else %}No Disponible{% endif %}</span> 
                 </li>
             </ul>
         </div>
         <div class="col-6">
             <ul class="about-list list-unstyled open-sans-font">
                 <li> 
-                    <span class="title">Address :</span> 
-                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Tunis</span> 
+                    <span class="title">Dirección :</span> 
+                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ professional.adress }}</span> 
                 </li>
                 <li> 
-                    <span class="title">phone :</span> 
-                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">+21621184010</span> 
+                    <span class="title">Teléfono :</span> 
+                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ professional.phone }}</span> 
                 </li>
                 <li> 
-                    <span class="title">Email :</span> 
-                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">you@mail.com</span> 
+                    <span class="title">Correo Electrónico :</span> 
+                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ professional.email }}</span> 
                 </li>
-                <li> 
+                <!-- <li> 
                     <span class="title">Skype :</span> 
                     <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">lucy.milner</span> 
-                </li>
+                </li> -->
                 <li> 
-                    <span class="title">langages :</span> 
-                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">French, English</span>
+                    <span class="title">Idiomas :</span> 
+                    <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">{{ professional.lenguages }}</span>
                 </li>
             </ul>
         </div>
         <div class="col-12 mt-3">
             <a class="button" href="#">
-                <span class="button-text">Download CV</span>
+                <span class="button-text">Descargar CV</span>
                 <span class="button-icon fa fa-download"></span>
             </a>
         </div>

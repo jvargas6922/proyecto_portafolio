@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% load static %}
-{% block body_class %}nosotros{% endblock %}
+{% block body_class %}about{% endblock %}
 {% block content %}
 <!-- Page Title Starts  -->
     {% include 'partials/section_title_page.html' with title_page="ABOUT" title_span="ME" title_bg="Resume" %}  
@@ -11,16 +11,16 @@
     <div class="container">
         <div class="row">
             <!-- Personal Info Starts -->
-                {% include 'partials/section_personal_info.html' %}
+                {% include 'partials/section_personal_info.html' with professional=professional %}
             <!-- Personal Info Ends -->
 
             <!-- Boxes Starts -->
-                {% include 'partials/boxes.html' %}
+                {% include 'partials/boxes.html' with experience=experience %}
             <!-- Boxes Ends -->
         </div>
         <hr class="separator">
         <!-- Skills Starts -->
-            {% include 'partials/skills.html' %}
+            {% include 'partials/skills.html' with skills=skills %}
         <!-- Skills Ends -->
         <hr class="separator mt-1">
         <!-- Experience & Education Starts -->

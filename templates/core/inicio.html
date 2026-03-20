@@ -10,14 +10,13 @@
             <div>
                 <img src="{% static 'img/placeholder.jpg' %}"
                     class="img-fluid main-img-mobile d-none d-sm-block d-lg-none" alt="my picture" />
-                <h1 class="text-uppercase poppins-font">I'm lucy milner.
-                    <span>web designer</span>
+                <h1 class="text-uppercase poppins-font">
+                    {{ data.profesional }}
+                    <span>{{ data.profesion }}</span>
                 </h1>
-                <p class="open-sans-font">I'm a Tunisian based web designer & front‑end developer focused on crafting
-                    clean & user‑friendly experiences, I am passionate about building excellent software that improves
-                    the lives of those around me.</p>
+                <p class="open-sans-font">{{ data.descripcion }}</p>
                 <a class="button" href="{% url 'nosotros' %}">
-                    <span class="button-text">more about me</span>
+                    <span class="button-text">Más sobre mí</span>
                     <span class="button-icon fa fa-arrow-right"></span>
                 </a>
             </div>
